@@ -7,7 +7,7 @@
 /home/zhongzhen/dgface_release/build/bin/test_pipeline  
 - __How to Execute__  
 ./test_pipeline {NAMES_FILE} {DEST_IMG_DIR} {DEST_POINT_DIR}  
-  + NAMES_FILE: The file that store the file names (e.g. dataset/face/age/train.txt)
+  + NAMES_FILE: The file that store the original file names (e.g. dataset/face/age/train.txt)
   + DEST_IMG_DIR: The directory that stores the aligned images
   + DEST_POINT_DIR: The directory that stores the aligned points file
 
