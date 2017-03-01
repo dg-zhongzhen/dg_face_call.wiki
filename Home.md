@@ -12,8 +12,8 @@
   + DEST_POINT_DIR: The directory that stores the aligned points file
 
 ###Result
-- __NAMES_FILE__
-/home/zhongzhen/dataset/face/age/train.txt
+- __NAMES_FILE__  
+/home/zhongzhen/dataset/face/age/train.txt  
 - __DEST_IMG_DIR__  
 /home/zhongzhen/dgface_release/example/align_result/img/  
 - __DEST_POINT_DIR__  
