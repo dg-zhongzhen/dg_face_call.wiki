@@ -16,6 +16,9 @@
  最后两个模型的实验结果对比详见我的[第13周周报](https://tower.im/members/a5fe0299764c491da1e9c5d57abd6fb8/weekly_reports/?start_at=2017-03-27)  
  
 ## 数据
+### [第13周周报](https://tower.im/members/a5fe0299764c491da1e9c5d57abd6fb8/weekly_reports/?start_at=2017-03-27)中使用的数据
+在/home/zhongzhen/dataset/face/blur_0324/里，其中gen_name对应的模型是google_half_blur_gen，google_half_blur_tag
+
 ### 送标数据情况  
 * 我接手这个任务后，Blur数据总共送标了3次。第一次送标失败（因为原始数据是align过后的人脸，且标注标准过于严格），返回的数据中正样本（模糊图片）较少。由于标注标准过于严格，且数据源domain不明，所以个人建议放弃这批数据。
 * 第二次送标了3.3w重庆数据(chongqing_0308)和2.3w的libraf数据，返回的正样本（模糊图片）非常多。整理过后的name list在/home/zhongzhen/dataset/face/blur_cross_domain/下
@@ -24,6 +27,8 @@
     - name.txt 以上两个name list的和
 * 第三次送标了9w的重庆数据(chongqing_0313)，作为负样本的补充。就是海报人脸过多的那批。暂时还没有返回？路径是/home/zhongzhen/dataset/raw/chongqing_0313/data/0309_sample15w_align/，对应4月6日我发给你的标题为blur 9w的送标邮件  
 blur目前的数据统计在我的[第15周周报](https://tower.im/members/a5fe0299764c491da1e9c5d57abd6fb8/weekly_reports/?start_at=2017-04-10)
+
+
 ### 原始数据情况
 原始数据在/home/zhongzhen/dataset/raw下，都是从秦诚198服务器上拷下来的，其中的4个文件夹是有用的（有个align好像是zhaoxin建的？），里面分别有3个domain的数据  
 * chongqing_0308/ 221w的重庆原始数据
