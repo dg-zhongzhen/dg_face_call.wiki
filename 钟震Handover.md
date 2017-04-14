@@ -22,4 +22,5 @@
     - name_chongqing_0308.txt 重庆数据，正负样本的name list和label
     - name_libraf_0315.txt libraf数据，正负样本的name list和label
     - name.txt 以上两个name list的和
-* 第三次送标了9w的重庆数据(chongqing_0313)，作为负样本的补充。就是海报人脸过多的那批。暂时还没有返回？路径是/home/zhongzhen/dataset/raw/chongqing_0313/data/0309_sample15w_align/，对应4月6日我发给你的标题为blur 9w的送标邮件
+* 第三次送标了9w的重庆数据(chongqing_0313)，作为负样本的补充。就是海报人脸过多的那批。暂时还没有返回？路径是/home/zhongzhen/dataset/raw/chongqing_0313/data/0309_sample15w_align/，对应4月6日我发给你的标题为blur 9w的送标邮件  
+blur目前的数据统计在我的[第15周周报](https://tower.im/members/a5fe0299764c491da1e9c5d57abd6fb8/weekly_reports/?start_at=2017-04-10)
