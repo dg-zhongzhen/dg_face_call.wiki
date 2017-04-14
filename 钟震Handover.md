@@ -31,7 +31,11 @@ blur目前的数据统计在我的[第15周周报](https://tower.im/members/a5fe
     - old/ 53w
     - 0309/ 183w
 * libraf_0315/ 21w的libraf数据
-* dgface_fil/ 这个文件夹下又有跟上面3个同名的文件夹，是将上面3个domain的数据用dgface过滤（fil就是filter的意思）后的图片数据。过滤的时候没有把所有原始图片都过滤，都是得到所需图片数量时就把程序停了
+* dgface_fil/ 这个文件夹下又有跟上面3个同名的文件夹，是将上面3个domain的数据用dgface过滤（fil就是filter的意思）后的图片数据。过滤的时候没有把所有原始图片都过滤，都是得到所需图片数量时就把程序停了  
+
+## 评测和其他代码
+* /home/zhongzhen/caffe/python/find_blur.py 用现有模型以某一阈值筛选blur图片  
+* /home/
 
 # 152服务器
 人脸属性的任务已经交给了刘灏，数据和模型都已经交代给了他，模型跟blur一样用的也是左博给的google_half，我这里就简单介绍下有价值的代码  
