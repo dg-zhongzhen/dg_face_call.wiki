@@ -1,0 +1,25 @@
+# Guidelines
+ __151__ 服务器上的是跟blur相关的模型和数据  
+ __152__ 服务器上的是跟人脸属性相关的模型和数据
+## 关于模型  
+ 实习期间主要用的model的是左博给的Google Half。以下提到的所有文件名中包含google_half的都是这同一个model。但据刘灏说，这个Google Half有点问题，因为最后只有一层fc层，卷积层的深度从128骤降到20，再降到fc层的分类个数，这样会丢失很多信息。  
+ 之前对模型结构一直没有什么研究，就一直拿着这个model在做。。。
+
+# 151服务器  
+## 模型 
+ blur的模型比较简单，模型都放在/home/zhongzhen/caffe/models下，主要做的实验就是用google half代替原有的Lenet。以下几个模型目录是针对不同数据分别做的对比实验。
+ - google_half_blur 用原始的for_operation/blur/下的7K数据做的实验  
+ - google_half_blur_aug 对以上的7K数据做了数据增强（crop和flip），效果无明显提升  
+ - google_half_blur_gen gen是generate的缩写，表示当送标数据中负样本（清晰图片）不足时，用LeNet模型阈值<0.2产生的负样本  
+ - google_half_blur_tag tag表示当送标数据中负样本（清晰图片）不足时，用第一次标注失败（正样本非常少）返回的数据补充作负样本  
+
+ 最后两个模型的实验结果对比详见我的[第13周周报](https://tower.im/members/a5fe0299764c491da1e9c5d57abd6fb8/weekly_reports/?start_at=2017-03-27)  
+ 
+## 数据  
+### 送标数据情况  
+* 我接手这个任务后，Blur数据总共送标了3次。第一次送标失败（因为原始数据是align过后的人脸，且标注标准过于严格），返回的数据中正样本（模糊图片）较少。由于标注标准过于严格，且数据源domain不明，所以个人建议放弃这批数据。
+* 第二次送标了3.3w重庆数据(chongqing_0308)和2.3w的libraf数据，返回的正样本（模糊图片）非常多。整理过后的name list在/home/zhongzhen/dataset/face/blur_cross_domain/下
+    - name_chongqing_0308.txt 重庆数据，正负样本的name list和label
+    - name_libraf_0315.txt libraf数据，正负样本的name list和label
+    - name.txt 以上两个name list的和
+* 第三次送标了9w的重庆数据(chongqing_0313)，作为负样本的补充。就是海报人脸过多的那批。暂时还没有返回？路径是/home/zhongzhen/dataset/raw/chongqing_0313/data/0309_sample15w_align/，对应4月6日我发给你的标题为blur 9w的送标邮件
