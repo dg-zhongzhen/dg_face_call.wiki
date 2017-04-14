@@ -17,7 +17,7 @@
  
 ## 数据
 ### [第13周周报](https://tower.im/members/a5fe0299764c491da1e9c5d57abd6fb8/weekly_reports/?start_at=2017-03-27)中使用的数据
-在/home/zhongzhen/dataset/face/blur_0324/里，其中gen_name.txt对应的模型是google_half_blur_gen，gen_tag.txt对应的模型是google_half_blur_tag
+在/home/zhongzhen/dataset/face/blur_0324/里，0324是创建这个文件夹的日期。其中gen_name.txt对应的模型是google_half_blur_gen，gen_tag.txt对应的模型是google_half_blur_tag
 
 ### 送标数据情况  
 * 我接手这个任务后，Blur数据总共送标了3次。第一次送标失败（因为原始数据是align过后的人脸，且标注标准过于严格），返回的数据中正样本（模糊图片）较少。由于标注标准过于严格，且数据源domain不明，所以个人建议放弃这批数据。
