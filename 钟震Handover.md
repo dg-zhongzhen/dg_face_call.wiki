@@ -43,6 +43,7 @@ blur目前的数据统计在我的[第15周周报](https://tower.im/members/a5fe
 ## 评测和其他代码
 * /home/zhongzhen/caffe/python/find_blur.py 用现有模型以某一阈值筛选blur图片  
 * /home/zhongzhen/caffe/python/age_predict.py 评测一个年龄模型，画出我[第12周周报](https://tower.im/members/a5fe0299764c491da1e9c5d57abd6fb8/weekly_reports/?start_at=2017-03-20)里的stakced bar图，横轴是年龄误差，纵轴是百分比
+* /home/zhongzhen/dl_toolkits/python/log_loss.py 根据caffe的log画出loss下降的趋势和对比，观察overfitting的情况（刘灏用的DIGITS也有类似功能），这个代码已经push到了github.com/xzblueofsky/dl_toolkits的zhongzhen这个branch里
 
 
 
